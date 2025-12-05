@@ -1,6 +1,6 @@
 # Claude Skills with CLI Tools
 
-A pattern for building Claude Code skills that minimize context usage through self-contained CLI scripts.
+A pattern for building Claude Code skills that minimize context usage through self-contained, modular CLI scripts with progressive disclosure.
 
 ## The Problem
 
